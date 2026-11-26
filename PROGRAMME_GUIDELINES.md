@@ -1,18 +1,24 @@
-# Programme-Specific Requirements and Disclaimer
+# Report Templates and Programme Requirements
 
-> **IMPORTANT — NOT AN OFFICIAL SUBMISSION TEMPLATE:** The Computing Research Framework (CRF) is a general-purpose educational resource. It is **not** presented as an official, current or School-approved report, dissertation or thesis template for NUS SoC FYP, UROP, MComp or other programmes. Requirements may change without notice. The maintainers have **not independently certified compliance** with current cover-page specifications, declarations, endorsements, binding, pagination, references, length, file formats, assessment or submission procedures. Students are solely responsible for checking the latest authoritative programme instructions and clarifying uncertainties with their course coordinator, supervisor or School administrative office. Official instructions always take precedence.
+The SRI report templates provided in this repository are the official report templates for the NUS School of Computing Summer Research Internship (SRI) Programme. SRI participants should use these templates when preparing their final research reports.
+
+The Computing Research Framework (CRF) and its general-purpose report templates are designed to support structured scientific inquiry, research competency development and scientific reporting across computing disciplines.
+
+Students undertaking other programmes and courses, including FYP, UROP, MComp and research-based course projects, are encouraged to use the CRF guidelines and general-purpose templates as a starting point to structure, develop and document their research.
+
+Before final submission, students must ensure that their reports comply with the latest requirements of their respective programmes or courses, including front matter, declarations, acknowledgements, endorsements, formatting and submission requirements. Where differences exist, programme-specific requirements take precedence.
 
 ## SRI — Summer Research Internship
 
-Use the dedicated `word/SRI_Report_Template.docx` or `latex/main.tex`. These provide the **Student Declaration and Faculty Advisor Endorsement** required by the SRI programme. Both signatories must sign or expressly authorise their own signatures. The final report, including the declaration/endorsement page, must be submitted through the **designated NUS DSpace repository within two weeks after the last day of the internship**, in accordance with the current SRI Secretariat instructions. Do not make restricted research public without authorisation. Publication is encouraged, not required for completion.
+Use the official SRI [Word template](word/SRI_Report_Template.docx) or [LaTeX template](latex/main.tex). No separate report template needs to be obtained from the SRI Secretariat. These provide the **Student Declaration and Faculty Advisor Endorsement** required by the SRI programme. Both signatories must sign or expressly authorise their own signatures. The final report, including the declaration/endorsement page, must be submitted through the **designated NUS DSpace repository within two weeks after the last day of the internship**, in accordance with the current SRI Secretariat instructions. Do not make restricted research public without authorisation. Publication is encouraged, not required for completion.
 
 ## FYP / UROP / MComp Thesis
 
-Use the CRF's guidance, canvas, traceability matrix and scientific structure as supplementary research aids. **Do not assume the generic CRF Word/LaTeX report is submission compliant.** Replace or adjust its front matter, layout and other formatting to meet the latest official requirements of your degree, course and School. Declaration and endorsement requirements must be determined from those current official instructions.
+Students are encouraged to use the CRF guidelines, canvas, traceability matrix and general-purpose Word or LaTeX templates to structure and develop their research reports or theses. Check the current programme requirements early and adapt the front matter, declarations, acknowledgements, endorsements, layout and other formatting as needed before final submission. The generic templates have not been certified against programme-specific submission requirements.
 
 ## CS4240 — Interaction Design for Virtual and Augmented Reality
 
-Use the canvas and CRF research practices where relevant, but follow current CS4240 teaching-team instructions for Concept, Alpha, Beta and Gold phases, short-paper format, project assessment and deliverables. **The generic CRF does not add an endorsement requirement; CS4240 projects do not require Faculty Advisor endorsement under the discussed course arrangements.** Follow the applicable official ACM author template where prescribed rather than the generic report layout.
+Use the canvas and CRF research practices where relevant, but follow current CS4240 teaching-team instructions for Concept, Alpha, Beta and Gold phases, short-paper format, project assessment and deliverables. **The generic CRF does not add an endorsement requirement; CS4240 projects do not require Faculty Advisor endorsement under the current course arrangements.** Follow the applicable official ACM author template where prescribed rather than the generic report layout.
 
 ## CS4350 and other project-based courses
 
