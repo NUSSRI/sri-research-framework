@@ -1,4 +1,5 @@
 # Computing Research Framework (CRF)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24568843.svg)](https://doi.org/10.5281/zenodo.24568843)
 
 **Structured scientific inquiry and research competency development**  
 **Repository:** [NUSSRI/sri-research-framework](https://github.com/NUSSRI/sri-research-framework)
@@ -6,6 +7,8 @@
 The **Computing Research Framework (CRF)** provides adaptable research guidance across computing disciplines. It develops the principles of the **Metaverse Research Canvas (CS4240/CS4350)** and the **NUS School of Computing Summer Research Internship (SRI)** technical report framework.
 
 The CRF emphasises research formulation, critical analysis of literature, appropriate methodology, systematic evaluation, research traceability, responsible research, reproducibility and scientific communication. Publication is encouraged, never implied to be a requirement of CRF itself.
+
+The CRF is the general-purpose core framework for independent adoption and adaptation. The NUS SRI Programme represents a programme-specific adaptation of the current framework, incorporating institutional reporting and administrative requirements.
 
 ## Report Templates and Programme Requirements
 
@@ -85,14 +88,45 @@ The framework is independent of the final format: technical reports, theses, dis
 
 Obtain required approvals **before** collecting regulated or human-participant data. A public template does not confer permission to release research artefacts, student data, signatures, unpublished results, NUS branding or third-party copyrighted material. Do not commit completed student reports, personal information, confidential data, credentials or proprietary materials here. Contributions and AI/tool assistance must be disclosed when required.
 
-## Adoption, attribution and citation
+## Adoption and attribution
 
 The framework is intended to be adapted by educators and research programmes worldwide. Please [report your adoption](ADOPTIONS.md) and cite the original source using [`CITATION.cff`](CITATION.cff). GitHub forks and stars indicate visibility but do not prove educational adoption.
 
 ## Academic origin
 
-Developed from research guidance used in NUS SoC's SRI programme and teaching in CS4240/CS4350. The framework's original academic lead should be recorded in `CITATION.cff` after verifying the preferred bibliographic name and contribution attribution. The label "NUS SoC" identifies educational context and does not imply formal School approval of these generic templates.
+Developed from research guidance used in NUS SoC's SRI programme and teaching in CS4240/CS4350. The label "NUS SoC" identifies educational context and does not imply formal School approval of these generic templates.
 
-**Licence:** Original educational materials in this repository are offered under [CC BY 4.0](LICENSE) to the extent that the repository maintainer has authority to license them. This licence does not grant rights to third-party materials, institutional names/logos/trademarks or completed student submissions. The [official licence terms](https://creativecommons.org/licenses/by/4.0/legalcode.en) apply.
+## Research Artefact and Permanent Archive
+
+The core Computing Research Framework (CRF) v2.0.0 is
+permanently archived on Zenodo.
+
+DOI: https://doi.org/10.5281/zenodo.24568843
+
+The archived release contains the general-purpose CRF and
+its supporting research artefacts. Programme-specific
+adaptations, including the official NUS SRI report
+templates, are maintained separately within this GitHub
+repository.
+
+## Citation
+
+If you use or adapt the Computing Research Framework (CRF)
+in your research, please cite:
+
+Anand, B. (2026). *Computing Research Framework (CRF):
+Structured Scientific Inquiry and Research Competency
+Development* (Version 2.0.0). Zenodo.
+https://doi.org/10.5281/zenodo.24568843
+
+The DOI refers to the archived core CRF and its supporting
+research artefacts, excluding programme-specific adaptations.
+
+Machine-readable citation metadata is available in
+[CITATION.cff](CITATION.cff).
+
+## Licence and contact
+
+**Licence:** Original research framework materials in this repository are offered under [CC BY 4.0](LICENSE) to the extent that the repository maintainer has authority to license them. This licence does not grant rights to third-party materials, institutional names/logos/trademarks or completed student submissions. The [official licence terms](https://creativecommons.org/licenses/by/4.0/legalcode.en) apply.
 
 **SRI enquiries:** SRI Secretariat. **CRF feedback:** [GitHub Issues](https://github.com/NUSSRI/sri-research-framework/issues).

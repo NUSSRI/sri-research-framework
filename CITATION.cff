@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use or adapt the Computing Research Framework, please cite this repository and acknowledge the framework authors."
+message: "If you use or adapt the Computing Research Framework, please cite the archived framework."
 title: "Computing Research Framework (CRF): Structured Scientific Inquiry and Research Competency Development"
 type: dataset
 version: "2.0.0"
@@ -8,7 +8,7 @@ authors:
     given-names: "Bhojan"
     affiliation: "National University of Singapore"
 repository-code: "https://github.com/NUSSRI/sri-research-framework"
-url: "https://github.com/NUSSRI/sri-research-framework"
+url: "https://doi.org/10.5281/zenodo.24568843"
 license: CC-BY-4.0
 keywords:
   - computing education
@@ -16,8 +16,10 @@ keywords:
   - research traceability
   - research scaffolding
   - research competency
-  - open educational resource
+  - research methodology
 abstract: >-
   A flexible, research-traceability-centred framework for formulating,
   conducting, evaluating and communicating scientific inquiry across
   computing disciplines and research-oriented educational programmes.
+doi: "10.5281/zenodo.24568843"
+date-released: "2026-11-27"
