@@ -30,4 +30,4 @@ Apply the CRF principles where appropriate. Course-specific formatting, deadline
 **Programme-controlled requirements:** cover, front matter, declarations, endorsement, length, margins, assessment, deadlines and submission.  
 **If they conflict:** programme requirements take precedence.
 
-For SRI questions, contact nussri@nus.edu.sg. For other programmes, consult their current official coordinators or administrative offices.
+For SRI questions, contact the SRI Secretariat. For other programmes, consult their current official coordinators or administrative offices.

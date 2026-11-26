@@ -95,4 +95,4 @@ Developed from research guidance used in NUS SoC's SRI programme and teaching in
 
 **Licence:** Original educational materials in this repository are offered under [CC BY 4.0](LICENSE) to the extent that the repository maintainer has authority to license them. This licence does not grant rights to third-party materials, institutional names/logos/trademarks or completed student submissions. The [official licence terms](https://creativecommons.org/licenses/by/4.0/legalcode.en) apply.
 
-**Contact:** nussri@nus.edu.sg
+**SRI enquiries:** SRI Secretariat. **CRF feedback:** [GitHub Issues](https://github.com/NUSSRI/sri-research-framework/issues).

@@ -4,7 +4,7 @@ The Computing Research Framework (CRF) is an adaptable educational resource for 
 
 ## Report an adoption
 
-Open an issue in the [repository](https://github.com/NUSSRI/sri-research-framework/issues) or contact nussri@nus.edu.sg. If comfortable, include:
+Open an issue in the [repository](https://github.com/NUSSRI/sri-research-framework/issues). If comfortable, include:
 
 - Institution and country
 - Programme or course; academic year
