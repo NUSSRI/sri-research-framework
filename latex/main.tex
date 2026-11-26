@@ -1,0 +1,203 @@
+\documentclass[11pt,a4paper]{report}
+\usepackage[margin=25mm]{geometry}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+
+% Replace these fields with your details.
+\newcommand{\reporttitle}{Research Project Title}
+\newcommand{\studentname}{Student Name}
+\newcommand{\studentid}{NUS ID}
+\newcommand{\homeuniversity}{Home University}
+\newcommand{\advisor}{Faculty Advisor Name}
+\newcommand{\internshipperiod}{Start Date -- End Date}
+\newcommand{\reportdate}{Month Year}
+
+% Set false to hide all instructional text in the final report.
+\newif\ifshowguidance
+\showguidancetrue
+\newcommand{\guidance}[1]{\ifshowguidance\par\medskip\noindent\textit{#1}\par\medskip\fi}
+\begin{document}
+\begin{titlepage}
+\centering
+{\Large Summer Research Internship (SRI)\par}
+\vspace{5mm}
+{\large Technical Report\par}
+\vfill
+{\LARGE\bfseries \reporttitle\par}
+\vspace{12mm}
+{\large \studentname\par}
+\homeuniversity\par
+\vfill
+School of Computing\\
+National University of Singapore\par
+\vspace{10mm}
+Faculty Advisor: \advisor\\
+Internship Period: \internshipperiod\\
+\reportdate
+\end{titlepage}
+
+\pagenumbering{roman}
+\chapter*{Declaration and Endorsement}
+\section*{Student Declaration}
+I declare that this report accurately represents my research contributions during the Summer Research Internship (SRI). I have duly acknowledged all sources, collaborative contributions and tools used in preparing this report. This report has not previously been submitted for any degree.
+
+\bigskip
+\noindent Student Name: \studentname\\[3mm]
+Student ID: \studentid\\[3mm]
+Date: \rule{65mm}{0.4pt}\\[6mm]
+Signature: \rule{65mm}{0.4pt}
+
+\section*{Faculty Advisor's Endorsement}
+I confirm that I have reviewed this report and that, to the best of my knowledge, it accurately represents the student's research contributions during the SRI programme.
+
+\bigskip
+\noindent Faculty Advisor: \advisor\\[3mm]
+Department: \rule{65mm}{0.4pt}\\[3mm]
+Date: \rule{65mm}{0.4pt}\\[6mm]
+Signature: \rule{65mm}{0.4pt}
+
+\guidance{Signatures must be provided or expressly authorised by the respective signatories.}
+\chapter*{Abstract}
+\guidance{In approximately 200--300 words, summarise the background, gap, objective, methodology, principal findings and contribution. Quantify or state formal results where appropriate. Write last; avoid unsupported claims.}
+% Write your abstract here.
+\noindent Keywords: [4--6 relevant terms]
+\chapter*{Acknowledgements}
+\guidance{Acknowledge collaborators, funding and assistance, as appropriate.}
+\tableofcontents
+\clearpage
+\pagenumbering{arabic}
+\guidance{Use this template as a living research document from before arrival. Adapt the structure with your Faculty Advisor; retain the declaration and endorsement. Replace or remove all guidance before submission. Justify non-applicable methods; never invent evidence. Publication is encouraged, not required.}
+
+\chapter{Introduction and Research Formulation}
+\section{Background and motivation}
+\guidance{Establish the scientific context and significance. Who or what benefits, and why is the problem worth investigating? Cite evidence.}
+% Write your research content here.
+
+\section{Problem statement and research gap}
+\guidance{Define the unresolved problem precisely. Identify what existing knowledge or methods cannot explain or achieve; substantiate the gap with literature.}
+% Write your research content here.
+
+\section{Research questions and objectives}
+\guidance{Number answerable research questions (RQ1, RQ2, etc.). Map each to an objective and expected evidence. State hypotheses if appropriate.}
+% Write your research content here.
+
+\section{Scope and assumptions}
+\guidance{Specify boundaries, assumptions, constraints and intended conditions of applicability.}
+% Write your research content here.
+
+\section{Contributions}
+\guidance{Distinguish intended contributions from demonstrated contributions. State what is new, relative to prior work, without overstating novelty.}
+% Write your research content here.
+
+
+\chapter{Background and Related Work}
+\section{Foundational concepts}
+\guidance{Define necessary concepts and notation. Include only background needed to understand the investigation.}
+% Write your research content here.
+
+\section{Critical literature review}
+\guidance{Explain search scope and selection where relevant. Synthesise foundational and recent work by theme, not paper-by-paper summaries. Identify disagreements and evidence gaps.}
+% Write your research content here.
+
+\section{Comparative analysis and research positioning}
+\guidance{Compare relevant approaches, assumptions, evidence, strengths and limitations. Use a table if useful. Explain precisely how your work differs; cite the closest prior work.}
+% Write your research content here.
+
+
+\chapter{Research Methodology}
+\section{Research design}
+\guidance{Choose and justify an appropriate theoretical, experimental, empirical, design-based or mixed approach. Explain how it answers the research questions.}
+% Write your research content here.
+
+\section{Proposed approach and rationale}
+\guidance{Describe the method, model, proof strategy, architecture or investigation protocol. Explain alternatives and trade-offs; use diagrams, equations or pseudocode where useful.}
+% Write your research content here.
+
+\section{Validation plan}
+\guidance{For each RQ, specify evidence, reference conditions, criteria and analysis. Plan controls, uncertainty estimates or proof obligations as appropriate before examining outcomes. Record deviations.}
+% Write your research content here.
+
+\section{Ethics and responsible research}
+\guidance{Identify required approvals, permissions, privacy, security, intellectual property and responsible AI/tool use. Obtain approvals before relevant activities; explain non-applicability where appropriate.}
+% Write your research content here.
+
+
+\chapter{Research Execution}
+\section{Resources and procedure}
+\guidance{Document data provenance, participants, instruments, software, hardware, formal definitions or other resources as relevant. Describe the actual procedure sufficiently for independent scrutiny.}
+% Write your research content here.
+
+\section{Refinements and deviations}
+\guidance{Record changes from the plan, reasons, unsuccessful approaches and unexpected observations. Distinguish exploratory from confirmatory analysis.}
+% Write your research content here.
+
+\section{Reproducibility and verification}
+\guidance{Provide configurations, versions, seeds, protocols, derivations or other verification material where applicable. Describe access restrictions and how evidence can be checked.}
+% Write your research content here.
+
+
+\chapter{Results and Evaluation}
+\section{Evaluation setup and criteria}
+\guidance{Describe benchmarks, baselines, comparison conditions, proof assumptions or qualitative criteria. Justify choices and ensure fair comparisons; address leakage, confounding or bias as relevant.}
+% Write your research content here.
+
+\section{Principal findings}
+\guidance{Present evidence clearly with labelled figures, tables, formal results or qualitative findings. Include units, sample sizes and uncertainty where appropriate; report negative and inconclusive findings.}
+% Write your research content here.
+
+\section{Comparative and robustness analysis}
+\guidance{Test alternatives, sensitivity, boundary cases, counterexamples or competing interpretations where appropriate. Explain what was not evaluated and why.}
+% Write your research content here.
+
+\section{Research question synthesis}
+\guidance{For each RQ, state the finding, supporting evidence and whether it is fully, partly or not addressed. Do not claim more than the evidence supports.}
+% Write your research content here.
+
+
+\chapter{Discussion}
+\section{Interpretation and relation to prior work}
+\guidance{Explain why findings may have occurred and whether they support, contradict or extend prior research. Consider alternative explanations.}
+% Write your research content here.
+
+\section{Scientific and technical contributions}
+\guidance{State the new knowledge, capability or insight demonstrated. Link each claim to evidence and relevant prior work.}
+% Write your research content here.
+
+\section{Limitations and threats to validity}
+\guidance{Critically assess assumptions, methodology, data, measurement, analysis and interpretation. Consider internal, external, construct and conclusion validity where relevant.}
+% Write your research content here.
+
+\section{Generalisability and implications}
+\guidance{Explain where results may transfer and where they may not. Distinguish demonstrated implications from speculation.}
+% Write your research content here.
+
+
+\chapter{Conclusion and Future Research}
+\section{Summary and outcomes}
+\guidance{Summarise the problem, approach, key findings and contributions without introducing new evidence.}
+% Write your research content here.
+
+\section{Future research and dissemination}
+\guidance{Prioritise unresolved questions and further work. Discuss potential venues, additional evidence needed, and continued collaboration with the Faculty Advisor. Publication is encouraged, not required.}
+% Write your research content here.
+
+
+\chapter{Research Deliverables and Individual Contributions}
+\section{Deliverables and artefact availability}
+\guidance{List deliverables, status and permitted repository or access instructions. Include code, data, proofs, protocols or manuscripts as applicable. Do not disclose restricted materials.}
+% Write your research content here.
+
+\section{Individual and collaborative contributions}
+\guidance{Identify your own contributions, existing work, collaborators and assistance, including material AI/tool use where relevant. Discuss authorship and release permissions with the Faculty Advisor.}
+% Write your research content here.
+
+\guidance{Use a consistent academic citation style. Verify every reference and cite all sources used.}
+% Add citations with \cite{key}; replace the example in references.bib.
+\bibliographystyle{plain}
+\bibliography{references}
+\appendix
+\chapter{Supplementary Material (optional)}
+\guidance{Include supporting proofs, protocols, configurations, results or other material where appropriate and authorised.}
+\end{document}
