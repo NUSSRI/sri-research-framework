@@ -1,12 +1,26 @@
+# LaTeX working files
 *.aux
-*.log
-*.out
-*.toc
 *.bbl
 *.blg
-*.fls
 *.fdb_latexmk
+*.fls
+*.log
+*.out
 *.synctex.gz
+*.toc
+*.lof
+*.lot
+*.run.xml
+*.bcf
+*.nav
+*.snm
+*.vrb
+*.xdv
+# PDF outputs are normally generated artefacts; commit named previews explicitly.
 *.pdf
+!latex/SRI_Report_Preview.pdf
+!latex/CRF_Report_Preview.pdf
+!canvas/Computing_Research_Canvas.pdf
+# Word lock files
 ~$*
 .DS_Store
