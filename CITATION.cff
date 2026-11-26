@@ -4,7 +4,9 @@ title: "Computing Research Framework (CRF): Structured Scientific Inquiry and Re
 type: dataset
 version: "2.0.0"
 authors:
-  - name: "NUS SoC Summer Research Internship Programme"
+  - family-names: "Anand"
+    given-names: "Bhojan"
+    affiliation: "National University of Singapore"
 repository-code: "https://github.com/NUSSRI/sri-research-framework"
 url: "https://github.com/NUSSRI/sri-research-framework"
 license: CC-BY-4.0
